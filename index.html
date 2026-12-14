@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basel Al Sultan</title>
+<meta name="description" content="Hobbyist in apps, programming and technology.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,sans-serif;background:#1a1a1c;color:#fff}
+  .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;
+    padding:28px 26px 34px;overflow:hidden;
+    background:linear-gradient(160deg,#2c2c2f,#141416)}
+  .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 18%;display:block}
+  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.45) 34%,rgba(0,0,0,.05) 64%)}
+  .inner{position:relative;z-index:2;width:100%;max-width:620px;margin:0 auto}
+  h1{font-size:clamp(30px,9vw,44px);font-weight:500;letter-spacing:-.6px;line-height:1.1;
+    text-align:center;text-shadow:0 1px 14px rgba(0,0,0,.45)}
+  .copy{margin-top:16px;font-size:clamp(15px,4.2vw,17px);line-height:1.62;text-align:center;
+    color:#f4f4f5;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+  .copy p+p{margin-top:16px}
+  .rule{height:1px;background:rgba(255,255,255,.65);margin:22px 0 18px}
+  .actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#141416;text-decoration:none;
+    font-size:16px;font-weight:500;padding:13px 20px;border-radius:2px;transition:opacity .2s}
+  .btn:hover{opacity:.85}
+  .link{font-size:13px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:2px}
+  svg{flex:0 0 auto}
+</style>
+</head>
+<body>
+
+<!-- ضع صورتك بجانب هذا الملف وسمّها basel.jpg -->
+<section class="hero">
+  <img class="photo" src="basel.jpg" alt="Basel Al Sultan">
+  <div class="inner">
+    <h1>Basel Al Sultan</h1>
+    <div class="copy">
+      <p>Hobbyist in apps, programming and technology. Building small things, learning constantly, and following everything new in tech.</p>
+      <p>Always open to collaborations and interesting projects.</p>
+    </div>
+    <div class="rule"></div>
+    <div class="actions">
+      <a class="btn" href="mailto:Baselalsultan.se@gmail.com">
+        Get in touch
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5"/><path d="m3 6 9 6.5L21 6"/></svg>
+      </a>
+      <a class="link" href="https://se.linkedin.com/in/basel-alsultan-9aaa27337" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
